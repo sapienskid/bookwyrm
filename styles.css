@@ -1,0 +1,261 @@
+.book-search-modal .book-result-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 12px;
+  margin-bottom: 10px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  gap: 12px;
+}
+
+.book-search-modal .book-result-item:hover {
+  background-color: var(--background-modifier-hover);
+}
+
+.book-search-modal .book-result-item:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+}
+
+.book-search-modal .book-cover {
+  width: 75px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: var(--radius-s);
+  background-color: var(--background-secondary);
+  flex-shrink: 0;
+}
+
+.book-search-modal .book-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.book-search-modal .book-title {
+  font-size: var(--font-ui-large);
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.book-search-modal .book-authors {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.book-search-modal .book-year,
+.book-search-modal .book-meta {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.book-search-modal .book-category {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.book-search-modal .book-view-btn {
+  align-self: flex-end;
+  margin-top: auto;
+  font-size: var(--font-ui-smaller);
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.book-search-modal .bookwyrm-detail-actions button {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.book-search-modal .bookwyrm-error .mod-cta {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.book-search-modal .search-input-container {
+  display: flex;
+  width: 100%;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.book-search-modal .search-input-container input {
+  flex: 1;
+}
+
+.book-search-modal .bookwyrm-filter-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.book-search-modal .bookwyrm-filter-label {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.book-search-modal .results-container {
+  max-height: 55vh;
+  overflow-y: auto;
+}
+
+.book-search-modal .results-container.is-loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80px;
+}
+
+.book-search-modal .results-container.is-loading .bookwyrm-spinner {
+  width: 24px;
+  height: 24px;
+  border: 3px solid var(--background-modifier-border);
+  border-top-color: var(--interactive-accent);
+  border-radius: 50%;
+  animation: bookwyrm-spin 0.8s linear infinite;
+}
+
+@keyframes bookwyrm-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.book-search-modal .bookwyrm-status {
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+  margin-top: 8px;
+}
+
+.book-search-modal .bookwyrm-error {
+  text-align: center;
+  padding: 20px;
+  color: var(--text-normal);
+}
+
+.book-search-modal .bookwyrm-error p {
+  margin: 8px 0;
+}
+
+.book-search-modal .bookwyrm-error .mod-cta {
+  margin-top: 12px;
+}
+
+.book-search-modal .bookwyrm-back-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  cursor: pointer;
+  padding: 4px 0;
+  margin-bottom: 12px;
+  font-size: var(--font-ui-small);
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+
+.book-search-modal .bookwyrm-back-btn:hover {
+  color: var(--text-normal);
+}
+
+.book-search-modal .bookwyrm-detail {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.book-search-modal .bookwyrm-detail-header {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.book-search-modal .bookwyrm-detail-cover {
+  width: 128px;
+  height: auto;
+  max-height: 192px;
+  object-fit: contain;
+  border-radius: var(--radius-s);
+  background-color: var(--background-secondary);
+  flex-shrink: 0;
+}
+
+.book-search-modal .bookwyrm-detail-header-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.book-search-modal .bookwyrm-detail-title {
+  margin: 0 0 8px 0;
+  font-size: var(--font-ui-large);
+  font-weight: 700;
+  color: var(--text-normal);
+}
+
+.book-search-modal .bookwyrm-detail-authors {
+  margin: 0;
+  font-size: var(--font-ui-medium);
+  color: var(--text-muted);
+}
+
+.book-search-modal .bookwyrm-detail-metadata {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 4px 12px;
+  font-size: var(--font-ui-small);
+}
+
+.book-search-modal .bookwyrm-detail-meta-label {
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.book-search-modal .bookwyrm-detail-meta-value {
+  color: var(--text-normal);
+}
+
+.book-search-modal .bookwyrm-detail-section-title {
+  margin: 0 0 8px 0;
+  font-size: var(--font-ui-medium);
+  font-weight: 600;
+  color: var(--text-normal);
+}
+
+.book-search-modal .bookwyrm-detail-description {
+  margin: 0;
+  font-size: var(--font-ui-small);
+  color: var(--text-normal);
+  line-height: 1.5;
+}
+
+.book-search-modal .bookwyrm-detail-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.bookwyrm-placeholder-docs {
+  border-top: 1px solid var(--background-modifier-border);
+  padding-top: 1rem;
+  margin-top: 1rem;
+}
+
+.bookwyrm-placeholder-docs ul {
+  list-style-position: inside;
+  padding-left: 1rem;
+}
+
+.bookwyrm-placeholder-docs code {
+  background-color: var(--background-modifier-hover);
+  padding: 0.2em 0.4em;
+  border-radius: var(--radius-s);
+  font-size: 90%;
+}
