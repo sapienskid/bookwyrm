@@ -2,7 +2,7 @@
     "id": "bookwyrm",
     "name": "Bookwyrm",
     "version": "1.0.0",
-    "minAppVersion": "1.0.0",
+    "minAppVersion": "1.4.10",
     "description": "Search for books and create notes with pre-filled frontmatter.",
     "author": "Your Name",
     "authorUrl": "https://your-website.com",

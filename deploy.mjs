@@ -18,7 +18,7 @@ if (!existsSync(VAULT_PATH)) {
 execSync(`mkdir -p "${PLUGIN_DIR}"`, { stdio: 'inherit' });
 
 // Copy files
-const filesToCopy = ['main.js', 'manifest.json'];
+const filesToCopy = ['main.js', 'manifest.json', 'styles.css'];
 filesToCopy.forEach(file => {
     if (existsSync(file)) {
         execSync(`cp "${file}" "${PLUGIN_DIR}/"`, { stdio: 'inherit' });
